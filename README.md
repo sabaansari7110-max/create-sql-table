@@ -23,7 +23,7 @@ relational database concepts — from table creation to advanced querying.
 
 - MySQL / MySQL Workbench
 
-## 🎯 Purpose
+## 🎯 Purpose 
 
 This repository documents my SQL learning journey, focusing on writing 
 clean, well-structured queries that reflect real-world database design 
